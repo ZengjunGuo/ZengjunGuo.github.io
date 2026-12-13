@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 292" width="1640" height="584" font-family="Arial, Helvetica, sans-serif"><title>Annual wind risk in settlements with twice the population</title><rect fill="#fff" width="820" height="292"/>
+<text x="26" y="35" fill="#182c3c" font-size="20" font-weight="600" text-anchor="start">Annual wind risk in settlements with twice the population</text>
+<text x="26" y="58" fill="#4d6375" font-size="15" font-weight="400" text-anchor="start">Estimated ratio and 95% confidence interval</text>
+<path d="M235 72 L235 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M235 114 L235 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M235 156 L235 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M235 198 L235 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="235.0" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">1.4×</text>
+<path d="M303.923 72 L303.923 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M303.923 114 L303.923 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M303.923 156 L303.923 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M303.923 198 L303.923 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="303.92" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">1.6×</text>
+<path d="M372.846 72 L372.846 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M372.846 114 L372.846 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M372.846 156 L372.846 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M372.846 198 L372.846 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="372.85" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">1.8×</text>
+<path d="M441.769 72 L441.769 114" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M441.769 114 L441.769 156" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M441.769 156 L441.769 198" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M441.769 198 L441.769 240" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="441.77" y="261" fill="#182c3c" font-size="14" font-weight="600" text-anchor="middle">2.0×</text>
+<path d="M510.692 72 L510.692 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M510.692 114 L510.692 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M510.692 156 L510.692 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M510.692 198 L510.692 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="510.69" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">2.2×</text>
+<path d="M579.615 72 L579.615 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M579.615 114 L579.615 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M579.615 156 L579.615 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M579.615 198 L579.615 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="579.62" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">2.4×</text>
+<path d="M648.538 72 L648.538 114" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M648.538 114 L648.538 156" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M648.538 156 L648.538 198" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M648.538 198 L648.538 240" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="648.54" y="261" fill="#4d6375" font-size="14" font-weight="400" text-anchor="middle">2.6×</text>
+<text x="26" y="97" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">Road asset losses</text>
+<text x="794" y="97" fill="#bd501c" font-size="18" font-weight="600" text-anchor="end">1.72×</text>
+<path d="M305.342 92 L385.346 92" fill="none" stroke="#bd501c" stroke-width="2.4"/>
+<path d="M305.342 87 L305.342 97" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<path d="M385.346 87 L385.346 97" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<circle cx="343.99" cy="92" r="5.2" fill="#bd501c" stroke="white" stroke-width="1"/>
+<text x="26" y="139" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">Commuters affected</text>
+<text x="794" y="139" fill="#006c79" font-size="18" font-weight="600" text-anchor="end">2.30×</text>
+<path d="M465.172 134 L635.95 134" fill="none" stroke="#006c79" stroke-width="2.4"/>
+<path d="M465.172 129 L465.172 139" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<path d="M635.95 129 L635.95 139" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<circle cx="545.98" cy="134" r="5.2" fill="#006c79" stroke="white" stroke-width="1"/>
+<text x="26" y="181" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">Power line losses</text>
+<text x="794" y="181" fill="#bd501c" font-size="18" font-weight="600" text-anchor="end">2.08×</text>
+<path d="M387.905 176 L560.633 176" fill="none" stroke="#bd501c" stroke-width="2.4"/>
+<path d="M387.905 171 L387.905 181" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<path d="M560.633 171 L560.633 181" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<circle cx="469.08" cy="176" r="5.2" fill="#bd501c" stroke="white" stroke-width="1"/>
+<text x="26" y="223" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">People without power</text>
+<text x="794" y="223" fill="#006c79" font-size="18" font-weight="600" text-anchor="end">1.96×</text>
+<path d="M386.691 218 L469.762 218" fill="none" stroke="#006c79" stroke-width="2.4"/>
+<path d="M386.691 213 L386.691 223" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<path d="M469.762 213 L469.762 223" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<circle cx="426.95" cy="218" r="5.2" fill="#006c79" stroke="white" stroke-width="1"/>
+<text x="26" y="279" fill="#4d6375" font-size="14" font-weight="400" text-anchor="start">At 2.0×, risk grows in proportion to population.</text>
+</svg>

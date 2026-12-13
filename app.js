@@ -10,7 +10,7 @@
     themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     themeButton.querySelector('.moon-icon').toggleAttribute('hidden', dark);
     themeButton.querySelector('.sun-icon').toggleAttribute('hidden', !dark);
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#1a1817' : '#f3f2f2';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#161c21' : '#fafaf9';
   }
   updateThemeLabel();
   themeButton.addEventListener('click', () => {
@@ -25,13 +25,13 @@
     }
   });
   const sectionLinks = [...document.querySelectorAll('.section-nav a, .mobile-section-nav nav a')];
-  const sections = [...document.querySelectorAll('main > section')];
+  const sections = [...document.querySelectorAll('main > section, .research-area')];
   const mobileMenu = document.querySelector('.mobile-section-nav details');
   let navPending = false;
   const updateSection = () => {
     let current = sections[0].id;
     for (const section of sections) {
-      if (section.getBoundingClientRect().top <= 120) current = section.id;
+      if (section.getBoundingClientRect().top <= 86) current = section.id === 'cyclone-lifelines' ? 'healthcare-risk' : section.id;
     }
     if (Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight - 2) current = sections.at(-1).id;
     sectionLinks.forEach(link => {
@@ -71,6 +71,7 @@
   if (typeof viewer.showModal === 'function') {
     document.querySelectorAll('.figure-open, .figure-enlarge').forEach(link => {
       link.addEventListener('click', event => {
+        if (link.classList.contains('figure-enlarge') && link.pathname.endsWith('.pdf')) return;
         if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
         event.preventDefault();
         const slide = link.closest('.gallery-slide');
@@ -80,7 +81,9 @@
         const playing = viewerSlide?.querySelector('.animation-toggle').getAttribute('aria-pressed') === 'true';
         viewerAnimation.textContent = playing ? 'Pause animation' : 'Play animation';
         viewerAnimation.setAttribute('aria-pressed', String(playing));
-        viewerImage.src = source.dataset.animationSrc ? source.src : (source.currentSrc || source.src);
+        viewerImage.src = source.currentSrc || source.src;
+        const key = slide.querySelector('.map-key');
+        document.getElementById('viewer-key').replaceChildren(...(key ? [key.cloneNode(true)] : []));
         viewerImage.alt = source.alt;
         viewerStage.style.setProperty('--figure-width', `${source.naturalWidth || source.getAttribute('width')}px`);
         document.getElementById('viewer-caption').textContent = slide.querySelector('figcaption').textContent;
@@ -89,6 +92,7 @@
         viewer.showModal();
       });
     });
+    viewerImage.addEventListener('click', () => zoomButton.click());
     zoomButton.addEventListener('click', () => setZoom(!viewerStage.classList.contains('is-zoomed')));
     document.getElementById('viewer-close').addEventListener('click', () => viewer.close());
     viewer.addEventListener('click', event => {
@@ -137,6 +141,8 @@
     let gesture = null;
     let suppressClick = false;
     const stage = gallery.querySelector('.gallery-stage');
+    const strip = gallery.querySelector('.map-switch');
+    const buttons = [...gallery.querySelectorAll('[data-index]')];
     const show = next => {
       const hadSlideFocus = slides.some(slide => slide.contains(document.activeElement));
       slides.forEach(pauseAnimation);
@@ -144,8 +150,36 @@
       slides.forEach((slide, index) => slide.hidden = index !== current);
       gallery.querySelector('.gallery-count').textContent = `${current + 1} / ${slides.length}`;
       gallery.querySelector('.gallery-select').value = String(current);
+      buttons.forEach((button,i) => button.setAttribute('aria-pressed',String(i===current)));
       if (hadSlideFocus) slides[current].querySelector('.figure-open').focus({preventScroll: true});
     };
+    if (strip) {
+      strip.hidden = false;
+      buttons.forEach(button => button.addEventListener('click', () => show(Number(button.dataset.index))));
+    }
+    // A citation or bookmark selects its own result before scrolling the page.
+    const follow = hash => {
+      const index = slides.findIndex(slide => '#'+slide.id === hash);
+      if (index < 0) return;
+      show(index);
+      const target = (hash === '#healthcare-risk' && gallery.closest('article')) || gallery;
+      target.scrollIntoView({block: 'start'});
+    };
+    const restore = () => follow(location.hash);
+    window.addEventListener('hashchange', restore);
+    window.addEventListener('load', () => requestAnimationFrame(restore), {once: true});
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      if (slides.some(slide => '#' + slide.id === link.hash)) {
+        link.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+          event.preventDefault();
+          if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+          follow(link.hash);
+          const control = strip && strip.clientWidth ? buttons[current] : gallery.querySelector('select');
+          control.focus({preventScroll: true});
+        });
+      }
+    });
     gallery.querySelector('.gallery-toolbar').hidden = false;
     gallery.querySelector('.gallery-controls').hidden = false;
     gallery.querySelector('.gallery-select').addEventListener('change', event => show(Number(event.target.value)));
@@ -156,9 +190,10 @@
       if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
       event.preventDefault();
       show(current + (event.key === 'ArrowRight' ? 1 : -1));
+      if (event.target.hasAttribute('data-index')) buttons[current].focus({preventScroll:true});
     });
     stage.addEventListener('pointerdown', event => {
-      if (!event.isPrimary || event.button !== 0) return;
+      if (!event.isPrimary || event.button !== 0 || event.target.closest('button')) return;
       gesture = {x: event.clientX, y: event.clientY};
       suppressClick = false;
     });
@@ -173,6 +208,9 @@
       }
     });
     stage.addEventListener('pointercancel', () => { gesture = null; });
+    stage.addEventListener('touchstart', event => {
+      if (event.touches.length !== 1) gesture = null;
+    }, {passive: true});
     stage.addEventListener('dragstart', event => event.preventDefault());
     stage.addEventListener('click', event => {
       if (suppressClick) {

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 368" width="720" height="736" font-family="Arial, Helvetica, sans-serif"><title>Annual wind risk in settlements with twice the population</title><rect fill="#fff" width="360" height="368"/>
+<text x="17" y="28" fill="#182c3c" font-size="17" font-weight="600" text-anchor="start">Wind risk at twice the population</text>
+<text x="17" y="49" fill="#4d6375" font-size="13" font-weight="400" text-anchor="start">Estimated ratio and 95% confidence interval</text>
+<path d="M17 86 L17 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M17 143 L17 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M17 200 L17 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M17 257 L17 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="17.0" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">1.4×</text>
+<path d="M67.1538 86 L67.1538 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M67.1538 143 L67.1538 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M67.1538 200 L67.1538 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M67.1538 257 L67.1538 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="67.15" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">1.6×</text>
+<path d="M117.308 86 L117.308 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M117.308 143 L117.308 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M117.308 200 L117.308 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M117.308 257 L117.308 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="117.31" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">1.8×</text>
+<path d="M167.462 86 L167.462 106" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M167.462 143 L167.462 163" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M167.462 200 L167.462 220" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M167.462 257 L167.462 277" fill="none" stroke="#4d6375" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="167.46" y="297" fill="#182c3c" font-size="12" font-weight="600" text-anchor="middle">2.0×</text>
+<path d="M217.615 86 L217.615 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M217.615 143 L217.615 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M217.615 200 L217.615 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M217.615 257 L217.615 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="217.62" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">2.2×</text>
+<path d="M267.769 86 L267.769 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M267.769 143 L267.769 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M267.769 200 L267.769 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M267.769 257 L267.769 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="267.77" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">2.4×</text>
+<path d="M317.923 86 L317.923 106" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M317.923 143 L317.923 163" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M317.923 200 L317.923 220" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<path d="M317.923 257 L317.923 277" fill="none" stroke="#d7e0e6" stroke-width="0.9"/>
+<text x="317.92" y="297" fill="#4d6375" font-size="12" font-weight="400" text-anchor="middle">2.6×</text>
+<text x="17" y="81" fill="#182c3c" font-size="14" font-weight="400" text-anchor="start">Road asset losses</text>
+<text x="343" y="81" fill="#bd501c" font-size="15" font-weight="600" text-anchor="end">1.72×</text>
+<path d="M68.186 96 L126.404 96" fill="none" stroke="#bd501c" stroke-width="2.4"/>
+<path d="M68.186 91 L68.186 101" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<path d="M126.404 91 L126.404 101" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<circle cx="96.31" cy="96" r="5.2" fill="#bd501c" stroke="white" stroke-width="1"/>
+<text x="17" y="138" fill="#182c3c" font-size="14" font-weight="400" text-anchor="start">Commuters affected</text>
+<text x="343" y="138" fill="#006c79" font-size="15" font-weight="600" text-anchor="end">2.30×</text>
+<path d="M184.491 153 L308.763 153" fill="none" stroke="#006c79" stroke-width="2.4"/>
+<path d="M184.491 148 L184.491 158" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<path d="M308.763 148 L308.763 158" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<circle cx="243.29" cy="153" r="5.2" fill="#006c79" stroke="white" stroke-width="1"/>
+<text x="17" y="195" fill="#182c3c" font-size="14" font-weight="400" text-anchor="start">Power line losses</text>
+<text x="343" y="195" fill="#bd501c" font-size="15" font-weight="600" text-anchor="end">2.08×</text>
+<path d="M128.265 210 L253.956 210" fill="none" stroke="#bd501c" stroke-width="2.4"/>
+<path d="M128.265 205 L128.265 215" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<path d="M253.956 205 L253.956 215" fill="none" stroke="#bd501c" stroke-width="1.5"/>
+<circle cx="187.34" cy="210" r="5.2" fill="#bd501c" stroke="white" stroke-width="1"/>
+<text x="17" y="252" fill="#182c3c" font-size="14" font-weight="400" text-anchor="start">People without power</text>
+<text x="343" y="252" fill="#006c79" font-size="15" font-weight="600" text-anchor="end">1.96×</text>
+<path d="M127.382 267 L187.831 267" fill="none" stroke="#006c79" stroke-width="2.4"/>
+<path d="M127.382 262 L127.382 272" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<path d="M187.831 262 L187.831 272" fill="none" stroke="#006c79" stroke-width="1.5"/>
+<circle cx="156.68" cy="267" r="5.2" fill="#006c79" stroke="white" stroke-width="1"/>
+<text x="17" y="332" fill="#4d6375" font-size="13" font-weight="400" text-anchor="start">At 2.0×, risk grows in proportion to population.</text>
+<text x="17" y="351" fill="#4d6375" font-size="12" font-weight="400" text-anchor="start">Wind simulations for the 1995–2014 climate.</text>
+</svg>

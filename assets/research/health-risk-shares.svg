@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 224" width="1640" height="448" font-family="Arial, Helvetica, sans-serif"><title>Share of the 52-city total in the ten cities with high wind exposure, high hospital loss rates and low relative physician supply</title><rect fill="#fff" width="820" height="224"/>
+<text x="26" y="34" fill="#182c3c" font-size="20" font-weight="600" text-anchor="start">Ten cities’ share of the regional total</text>
+<text x="26" y="57" fill="#4d6375" font-size="15" font-weight="400" text-anchor="start">52 coastal cities in China, 2015–2024</text>
+<text x="26" y="96" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">Potential hospital asset losses</text>
+<path d="M345 90 L717 90" fill="none" stroke="#e9eef1" stroke-width="18"/>
+<path d="M345 90 L565.258 90" fill="none" stroke="#bd501c" stroke-width="18"/>
+<text x="794" y="96" fill="#bd501c" font-size="18" font-weight="600" text-anchor="end">59.2%</text>
+<text x="26" y="142" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">Wind exposure among adults aged 65+</text>
+<path d="M345 136 L717 136" fill="none" stroke="#e9eef1" stroke-width="18"/>
+<path d="M345 136 L431.895 136" fill="none" stroke="#275585" stroke-width="18"/>
+<text x="794" y="142" fill="#275585" font-size="18" font-weight="600" text-anchor="end">23.4%</text>
+<text x="26" y="188" fill="#182c3c" font-size="16" font-weight="400" text-anchor="start">General hospital physicians</text>
+<path d="M345 182 L717 182" fill="none" stroke="#e9eef1" stroke-width="18"/>
+<path d="M345 182 L392.522 182" fill="none" stroke="#006c79" stroke-width="18"/>
+<text x="794" y="188" fill="#006c79" font-size="18" font-weight="600" text-anchor="end">12.8%</text>
+</svg>
